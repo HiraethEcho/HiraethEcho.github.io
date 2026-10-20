@@ -28,7 +28,7 @@
 
 ### Currently learning
 
-- PyTorch / libtorch
+- PyTorch
 - LLM pre-training and post-training（LLM 预训练与后训练）
 - Mathematical data processing（数学数据处理）
 
@@ -83,9 +83,9 @@
 
 ### Languages & tools 语言与工具
 
-- C++ (libtorch), Rust, C, Shell
-- Daily development on Arch Linux (Niri/dwm) + Neovim（日常开发环境）
-- Git, LaTeX
+- C++, Rust, C, Shell
+- 熟练使用 Linux、Git、Codex、pi 等开发工具；日常使用 Arch Linux (Niri/dwm) + Neovim
+- LaTeX
 - TUI development (ratatui)
 
 ### Projects 项目
@@ -103,7 +103,7 @@
 
 - 研究 harness：搭建并维护 AI 辅助数学研究的工作流（Rethlas 的 fork 与改进、co-mathematician 等智能体架构的学习与实践）。
 - Lean 4：学习形式化与证明仓库维护。
-- 学习与探索：LLM 预训练、后训练与数学数据处理；PyTorch / libtorch 在数学场景的应用。
+- 学习与探索：LLM 预训练、后训练与数学数据处理；PyTorch 在数学场景的应用。
 
 ## experience
 
