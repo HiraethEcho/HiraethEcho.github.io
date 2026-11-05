@@ -23,4 +23,4 @@ disableKinds = ['taxonomy', 'term']
         title = true
 
 [params]
-  description = '个人主页与写作、项目和论文'
+  description = '个人主页'
